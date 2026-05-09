@@ -1,0 +1,2 @@
+@media (max-width:980px){.hero{grid-template-columns:1fr}.grid-4{grid-template-columns:repeat(2,1fr)}.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:680px){.grid-4,.grid-3,.grid-2{grid-template-columns:1fr}.nav-links{display:none}.hero-card{padding:18px}.page{padding-top:14px}}

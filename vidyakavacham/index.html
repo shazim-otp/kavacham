@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VIDYAKAVACHAM</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script defer src="js/supabase.js"></script><script defer src="js/auth.js"></script><script defer src="js/language.js"></script><script defer src="js/theme.js"></script>
+</head>
+<body>
+  <header class="nav"><div class="container nav-inner"><div class="brand"><div class="brand-logo"></div><div><h1 data-i18n="brand">VIDYAKAVACHAM</h1><p data-i18n="tagline">Safe Education For Everyone</p></div></div><nav class="nav-links"><a href="index.html">Home</a><a href="login.html">Login</a><a href="help.html">Help</a></nav><div class="top-actions"><select id="langSelect"><option value="en">English</option><option value="ml">Malayalam</option><option value="hi">Hindi</option><option value="ta">Tamil</option><option value="te">Telugu</option><option value="ur">Urdu</option></select><button id="themeToggle" class="btn btn-outline">Theme</button></div></div></header>
+  <main class="page"><div class="container">
+    <section class="hero">
+      <div class="hero-card glass fade-in">
+        <h2 data-i18n="hero_title">Secure Education, Secure Future.</h2>
+        <p data-i18n="hero_text">Report bullying, harassment, abuse and unsafe environments confidentially.</p>
+        <div class="grid-2">
+          <a class="btn btn-primary" href="complaint-society.html">Complaint Against Society</a>
+          <a class="btn btn-secondary" href="complaint-teacher.html">Complaint Against Teacher</a>
+          <a class="btn btn-outline" href="complaint-student.html">Complaint Against Students/Colleagues</a>
+          <a class="btn btn-primary" href="complaint-teacher-student.html">Teacher Complaint Against Students</a>
+        </div>
+      </div>
+      <div class="glass card float"><img src="C:/Users/shaza/Downloads/WhatsApp Image 2026-05-09 at 11.49.09 AM.jpeg" alt="Hero" /></div>
+    </section>
+  </div></main>
+  <footer><div class="container">© 2026 Vidyakavacham | 1098 | 112 | 181</div></footer>
+  <script>document.addEventListener("DOMContentLoaded",()=>{theme.initTheme();lang.initLanguage();});</script>
+</body>
+</html>

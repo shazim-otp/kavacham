@@ -1,0 +1,2 @@
+(function(){async function loadNotifications(){const s=await auth.requireAuth();if(!s)return;const {data}=await sb.from('notifications').select('*').eq('user_id',s.user.id).order('created_at',{ascending:false});const box=document.getElementById('notifList');box.innerHTML=(data||[]).map(n=>`<div class="card"><strong>${auth.xssSafe(n.title)}</strong><p>${auth.xssSafe(n.message)}</p><small>${new Date(n.created_at).toLocaleString()}</small></div>`).join('')||'<p>No notifications.</p>';}
+window.notificationsPage={loadNotifications};})();
